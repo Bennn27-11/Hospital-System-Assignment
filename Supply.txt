@@ -1,0 +1,10 @@
+Surgical Masks|500|B-10234   
+Nitrile Gloves | 1000| G-55412   
+IV Drip Set | 120 | IV-88301  
+Syringes (5ml) | 350 | SY-77120  
+Alcohol Swabs  | 800 | AS-99217  
+Bandages (Medium) | 250 | BD-44109  
+Saline Solution 0.9%  | 60  | SS-11398  
+Thermometer Strips| 150 | TH-62014  
+Face Shields   | 200 | FS-31278
+Blood Collection Tubes | 300 | BT-50473  
